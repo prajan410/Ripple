@@ -147,7 +147,7 @@ app/google-services.json
 
 ---
 
-## 🔐 Permissions Required
+##  Permissions Required
 
 * `BLUETOOTH_SCAN`
 * `BLUETOOTH_ADVERTISE`
@@ -156,7 +156,7 @@ app/google-services.json
 
 ---
 
-## 🧪 Testing the Mesh
+##  Testing the Mesh
 
 1. Install app on multiple devices
 2. Enable Bluetooth on all devices
@@ -169,6 +169,6 @@ app/google-services.json
 
 ---
 
-## 💡 Inspiration
+##  Inspiration
 
 Built to explore how decentralized systems can provide **resilient emergency communication** when traditional infrastructure fails.
